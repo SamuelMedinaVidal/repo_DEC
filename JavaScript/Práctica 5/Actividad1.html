@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 1</title>
+</head>
+<body>
+    <form id="formulario">
+        
+        <label>Nombre: <input type="text" name="nombre"></label>
+        <br>
+        <label>Apellidos: <input type="text" name="apellidos"></label>
+        <br>
+        <label>Teléfono: <input type="text" name="telefono"></label>
+        <br>
+        <label>Dni: <input type="text" name="dni"></label>
+        <br>
+        <label>Edad: <input type="number" name="edad"></label>
+
+        <br>
+        <p>Sexo:<br>
+            <label class="inline-label"><input type="radio" name="sexo" value="Hombre" checked> Hombre</label><br>
+            <label class="inline-label"><input type="radio" name="sexo" value="Mujer"> Mujer</label>
+        </p>
+
+        <br>
+        <label>Incluir mi foto: <input type="file" name="foto"></label>
+
+        <br>
+        <label class="inline-label">
+            <input type="checkbox" name="publicidad" checked> Enviar publicidad
+        </label>
+
+        <br>
+        <label>Elige tu afición favorita:
+            <select name="aficion">
+                <option value="musica">música</option>
+                <option value="lectura">lectura</option>
+                <option value="deporte">deporte</option>
+            </select>
+        </label>
+        
+        <br>
+        <label>Observaciones:
+            <textarea name="observaciones" rows="4" cols="50"></textarea>
+        </label>
+
+        <section class="botones">
+            <button type="submit">Guardar cambios</button>
+            <button type="reset">Borrar los datos introducidos</button>
+        </section>
+
+    </form>
+    <script src="Actividad1.js"></script>
+</body>
+</html>

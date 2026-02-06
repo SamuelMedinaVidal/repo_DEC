@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<envio>
+    <remitente>Pedro</remitente>
+    <mensaje>Enviando datos desde un fichero XML externo</mensaje>
+</envio>
